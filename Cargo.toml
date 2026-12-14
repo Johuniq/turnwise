@@ -6,7 +6,6 @@ rust-version = "1.89"
 description = "Outcome-aware output layer for AI coding agents: compress, enrich failures with source context, and measure net token savings."
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/johuniq/turnwise"
-homepage = "https://github.com/johuniq/turnwise"
 readme = "README.md"
 keywords = ["ai", "agent", "cli", "tokens", "claude-code"]
 categories = ["command-line-utilities", "development-tools"]
