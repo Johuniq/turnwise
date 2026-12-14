@@ -1,0 +1,21 @@
+name: Filter request
+description: Ask for support for a command whose output is too noisy
+labels: [filter]
+body:
+  - type: input
+    id: cmd
+    attributes:
+      label: Command and tool version
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Sample output (a failing run if possible; redact secrets)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: keep
+    attributes:
+      label: What must never be dropped?
