@@ -158,6 +158,7 @@ pub fn run_inherited(argv: &[String]) -> Result<i32> {
 mod tests {
     use super::*;
 
+    #[cfg(unix)]
     fn sh(script: &str) -> Vec<String> {
         vec!["sh".into(), "-c".into(), script.into()]
     }

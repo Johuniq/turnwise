@@ -242,7 +242,7 @@ pub fn build_snippets(
         bytes += body.len();
         let shown = abs
             .strip_prefix(&root)
-            .map(|r| r.to_string_lossy().into_owned())
+            .map(|r| r.to_string_lossy().replace('\\', "/"))
             .unwrap_or_else(|_| abs.to_string_lossy().into_owned());
         seen_regions.push((abs.clone(), start, end));
         out.push(Snippet {

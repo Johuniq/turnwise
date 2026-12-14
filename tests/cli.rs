@@ -7,7 +7,9 @@
 
 use serde_json::Value;
 use std::io::Write;
-use std::path::{Path, PathBuf};
+#[cfg(unix)]
+use std::path::Path;
+use std::path::PathBuf;
 use std::process::{Command, Output, Stdio};
 
 struct Env {
@@ -85,6 +87,7 @@ fn noisy_env() -> Env {
     env
 }
 
+#[cfg(unix)]
 fn footer_id(text: &str) -> String {
     let marker = "turnwise show ";
     let at = text.find(marker).expect("footer with show id") + marker.len();
